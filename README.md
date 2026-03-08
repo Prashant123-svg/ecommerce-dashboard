@@ -30,7 +30,7 @@ This page focuses on **overall sales performance and trends across years**.
 
 ### Screenshot
 
-![Year Wise Analysis]<img width="1918" height="925" alt="Screenshot 2026-03-08 162000" src="https://github.com/user-attachments/assets/3a092ca2-b653-4ea2-8e19-ee20e69daa51" />
+![Year Wise Analysis]<img width="1919" height="925" alt="Screenshot 2026-03-08 161945" src="https://github.com/user-attachments/assets/6540f25f-13fa-48f6-8e98-39651d59a99c" />
 
 
 ---
@@ -50,7 +50,7 @@ This page focuses on **customer behavior and product performance**.
 
 ### Screenshot
 
-![Customer & Product Insights]<img width="1918" height="925" alt="Screenshot 2026-03-08 162000" src="https://github.com/user-attachments/assets/ebcbdf4e-d494-4e81-a84f-4a7279b07553" />
+![Customer & Product Insights]<img width="1919" height="916" alt="Screenshot 2026-03-08 162025" src="https://github.com/user-attachments/assets/2a638cce-fefa-421d-88bd-da2bfd1730e2" />
 
 
 ---
